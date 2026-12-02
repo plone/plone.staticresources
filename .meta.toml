@@ -9,4 +9,4 @@ commit-id = "2.13.1"
 codespell_skip = "*.min.js,*.min.js.map,*.svg,pnpm-lock.yaml,*.json,*/icons_country_flags.xml"
 
 [tox]
-test_matrix = {"6.2" = ["*"]}
+test_matrix = {"6.3" = ["*"], "6.2" = ["*"]}
