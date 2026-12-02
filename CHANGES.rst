@@ -8,6 +8,58 @@ Changelog
 
 .. towncrier release notes start
 
+3.1.0a4 (2026-12-02)
+--------------------
+
+New features:
+
+
+- Ignore unnecessary resources from original icon packages.
+
+  When updating icons with update-country-flags some resources (.gitignore files,
+  scripts) are installed, which we do not use nor want. These are git-ignored and
+  not added to the repository. update-bootstrap-icons only copies the SVG icons,
+  so the unused CSS and SCSS files and fonts are not installed at all.
+- Makefile: Add update-mockup-prerelease target for the newest Mockup pre-release (npm dist-tag `alpha`, `beta` or `rc`). @thet
+- Update Mockup to 5.7.0-alpha.4. See https://github.com/plone/mockup/releases/tag/5.7.0-alpha.4 @petschki
+
+
+Bug fixes:
+
+
+- Makefile update-country-flags: Use package version for commit message and changelog entry.
+- Makefile: Improve compatibility with macOS.
+
+  The previous Makefile used `.ONESHELL` and `.SHELLFLAGS`, features of GNU make
+  3.82. macOS ships with GNU make 3.81 and those features are not available. For
+  better compatibility (and maybe even maintainability), move the shell commands
+  into their own shell scripts.
+
+  Download Mockup and Bootstrap Icons from the npm registry instead of GitHub
+  releases. `make update-mockup` uses the npm dist-tag `latest`,
+  `make update-mockup-prerelease` the newest pre-release among the dist-tags
+  `alpha`, `beta` and `rc`. The Mockup update fails if the npm package contains
+  no built bundle. Country flags are downloaded as a tarball of the `main` branch,
+  which is resolved via `git ls-remote`. The update scripts do not use the rate
+  limited GitHub API, `wget` or `unzip` anymore.
+
+  @thet @petschki
+- Makefile: Install towncrier in the venv and reuse it.
+
+  This removes the need to have towncrier installed globally.
+
+  @thet
+
+
+Internal:
+
+
+- Move package metadata from ``setup.py`` to ``pyproject.toml``.
+  [plone devs]
+- Update configuration files.
+  [plone devs]
+
+
 3.1.0a3 (2026-09-17)
 --------------------
 
