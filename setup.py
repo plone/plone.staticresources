@@ -22,7 +22,6 @@ setup(
         "Framework :: Plone :: 6.2",
         "Framework :: Plone :: Core",
         "Programming Language :: Python",
-        "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
@@ -35,7 +34,7 @@ setup(
     author_email="plone-developers@lists.sourceforge.net",
     url="https://github.com/plone/plone.staticresources",
     license="GPL version 2",
-    python_requires=">=3.10",
+    python_requires=">=3.11",
     include_package_data=True,
     zip_safe=False,
     install_requires=[
