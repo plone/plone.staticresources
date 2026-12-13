@@ -8,6 +8,16 @@ Changelog
 
 .. towncrier release notes start
 
+2.3.10 (2026-12-13)
+-------------------
+
+Bug fixes:
+
+
+- Bundle only jQuery 3.7.1 again. Since 2.3.6 the bundle also contained jQuery 4.0.0. @petschki
+- Update mockup=5.4.12. See https://github.com/plone/mockup/releases/tag/5.4.12. @petschki
+
+
 2.3.9 (2026-11-09)
 ------------------
 
