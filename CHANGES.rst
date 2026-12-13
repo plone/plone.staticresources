@@ -8,6 +8,15 @@ Changelog
 
 .. towncrier release notes start
 
+2.1.20 (2026-12-13)
+-------------------
+
+Bug fixes:
+
+
+- Upgrade mockup to 5.1.19 (DOMPurify 3.5.1 security fix, Bootstrap 5.3.9, SortableJS 1.15.7). See https://github.com/plone/mockup/releases/tag/5.1.19 @petschki
+
+
 2.1.19 (2026-11-09)
 -------------------
 
